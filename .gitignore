@@ -1,0 +1,12 @@
+venv) seweryn@macbook-pro-seweryna BackendLab % venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+.DS_Store
+.vscode/
+.idea/
+zsh: permission denied: venv/
+zsh: no such file or directory: __pycache__/
+zsh: no matches found: *.py[cod]
